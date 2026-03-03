@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_Navigation_FILE /Users/administrator/Desktop/Navigation/build/Desktop_x86_darwin_generic_mach_o_64bit-Debug/Navigation.app/Contents/MacOS/Navigation)
+set(__QT_DEPLOY_TARGET_Navigation_TYPE EXECUTABLE)

@@ -1,0 +1,1246 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		7779BD52643344CE92E6075E /* install */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 9D86DF391CC84C3483E4C956 /* Build configuration list for PBXAggregateTarget "install" */;
+			buildPhases = (
+				93426DA6A4AC2C2AC9CE883C /* CMake PostBuild Rules */,
+			);
+			dependencies = (
+				7A7475CF5BDE4ADEAED3A201 /* PBXTargetDependency */,
+			);
+			name = install;
+			productName = install;
+		};
+		983A5D8CA4A34A13B1751D33 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 6581179EC6B84727AE6D8FA4 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				06BC3BBC6D6C97CC63C06987 /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				81CB4D0791AC43E6B90D5815 /* PBXTargetDependency */,
+				4CB49D91B14F49B1B6263B65 /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+		A94232D6982D4A84820B8A2B /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 95966BF0C6D64FA791561A13 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				C25DEFD6A46B3FD9531BA6C0 /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		AF6A777A422B481CB8D3BE01 /* Navigation_autogen */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = EECE5FEA57204FABBF59F3FB /* Build configuration list for PBXAggregateTarget "Navigation_autogen" */;
+			buildPhases = (
+				FA004A01538721C1C553FA7E /* Generate CMakeFiles/Navigation_autogen */,
+			);
+			dependencies = (
+				68C058141C354194A14ADF3A /* PBXTargetDependency */,
+			);
+			name = Navigation_autogen;
+			productName = Navigation_autogen;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		0357B519F1D14D41B5B990F7 /* /Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework */ = {isa = PBXBuildFile; fileRef = 8BEB16A4F8404A59AEB4BE61 /* /Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework */; };
+		0B887EFF4C804556B084CE47 /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = A16EE90AE6734B4D8C366492 /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */; };
+		143C8AD8B6914E45A30006A0 /* /Users/administrator/Desktop/Navigation/MGraph.h */ = {isa = PBXBuildFile; fileRef = 26CB177D2A5A43CBBB806EF9 /* /Users/administrator/Desktop/Navigation/MGraph.h */; };
+		19A6CBD4AF084E64B4860990 /* /Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework */ = {isa = PBXBuildFile; fileRef = 5E48994AEEC34B1197787768 /* /Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework */; };
+		1F28A44B7C544884814B2437 /* /Users/administrator/Desktop/Navigation/alg.cpp */ = {isa = PBXBuildFile; fileRef = D744F151479A4D259E6A8311 /* /Users/administrator/Desktop/Navigation/alg.cpp */; };
+		2090FCB979B34B079513A408 /* /Users/administrator/Desktop/Navigation/main.cpp */ = {isa = PBXBuildFile; fileRef = E0F05BF97A024692BB0004F9 /* /Users/administrator/Desktop/Navigation/main.cpp */; };
+		2AB70BFE00004141BEEBA2C3 /* /Users/administrator/Desktop/Navigation/sqlite3.h */ = {isa = PBXBuildFile; fileRef = 1719F53C75A245D092855279 /* /Users/administrator/Desktop/Navigation/sqlite3.h */; };
+		4563537944C14154B09FC573 /* /Users/administrator/Desktop/Navigation/sqlite3.c */ = {isa = PBXBuildFile; fileRef = 62C01292E3294BC3B74D1BE1 /* /Users/administrator/Desktop/Navigation/sqlite3.c */; };
+		47362CCB051943E88095472C /* /Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework */ = {isa = PBXBuildFile; fileRef = 1CCF0FEB26774AB8B69532EE /* /Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework */; };
+		4ABCCC959CA94B518E966E28 /* /Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework */ = {isa = PBXBuildFile; fileRef = 2C643BBACB944B22B34ECB0F /* /Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework */; };
+		513EA7AE2F4D4530B24FF5DD /* /Users/administrator/Desktop/Navigation/welcome.h */ = {isa = PBXBuildFile; fileRef = AA195A2BBBD8411CA7DCE26D /* /Users/administrator/Desktop/Navigation/welcome.h */; };
+		5E594BE0BAB04350AE6C24D1 /* /Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework */ = {isa = PBXBuildFile; fileRef = AC8FC13DB4774CD4B8CD13C8 /* /Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework */; };
+		783F23F8702F4D2B90BC6229 /* /Users/administrator/Desktop/Navigation/sqlite3ext.h */ = {isa = PBXBuildFile; fileRef = A50B557517B94DF089005C09 /* /Users/administrator/Desktop/Navigation/sqlite3ext.h */; };
+		7EAB1BA03ACC4D65AAC4C722 /* /Users/administrator/Desktop/Navigation/Dijkstra.h */ = {isa = PBXBuildFile; fileRef = 1495BAF0F9E149AFA83236B5 /* /Users/administrator/Desktop/Navigation/Dijkstra.h */; };
+		85AFEA9BA7874C2EBDC11CBE /* /Users/administrator/Desktop/Navigation/dijkstra.cpp */ = {isa = PBXBuildFile; fileRef = 0FB2168085D84B38B6A58754 /* /Users/administrator/Desktop/Navigation/dijkstra.cpp */; };
+		9E1FC5DD03084FC281F8EF87 /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/mocs_compilation.cpp */ = {isa = PBXBuildFile; fileRef = 40D8EBA8A84F4C76A865987C /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/mocs_compilation.cpp */; };
+		A158797F8E1D496E98B15D28 /* /Users/administrator/Desktop/Navigation/collectdata.cpp */ = {isa = PBXBuildFile; fileRef = 9A9365FDF3834F48BE622EE9 /* /Users/administrator/Desktop/Navigation/collectdata.cpp */; };
+		A589D777A3EE4127A13CBAFC /* /Users/administrator/Desktop/Navigation/welcome.cpp */ = {isa = PBXBuildFile; fileRef = 25D26A2C8E9D40909F58E2FC /* /Users/administrator/Desktop/Navigation/welcome.cpp */; };
+		A735D0ECBBD14A3699ACA2BB /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/.qt/launch_screen_storyboards/Navigation/LaunchScreen.storyboard */ = {isa = PBXBuildFile; fileRef = D1F50510ED4842E09022FBEC /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/.qt/launch_screen_storyboards/Navigation/LaunchScreen.storyboard */; };
+		B0637ABAE369463F966BE2E3 /* /Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework */ = {isa = PBXBuildFile; fileRef = 3735B6DE87B5484785EAEC8E /* /Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework */; };
+		B4D37325905A491BA191B96B /* /Users/administrator/Desktop/Navigation/campus_graph.dot */ = {isa = PBXBuildFile; fileRef = 4AAA5957A1744EB29B5CE1E2 /* /Users/administrator/Desktop/Navigation/campus_graph.dot */; };
+		BC2601EA0C6E44E895A636DC /* /Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework */ = {isa = PBXBuildFile; fileRef = 7332FBCE58C54C59B8499153 /* /Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework */; };
+		CBB70CFC58EB40AFBE71D6FA /* /Users/administrator/Desktop/Navigation/shell.c */ = {isa = PBXBuildFile; fileRef = 4E29C7FB79CD4F2A86C2BB95 /* /Users/administrator/Desktop/Navigation/shell.c */; };
+		CF5E445F95154E94AAADCB39 /* /Users/administrator/Desktop/Navigation/widget.cpp */ = {isa = PBXBuildFile; fileRef = FD97CFC95ED54AC0B35E0D03 /* /Users/administrator/Desktop/Navigation/widget.cpp */; };
+		D4E542BBE57844A18F7FDCC8 /* /Users/administrator/Desktop/Navigation/widget.h */ = {isa = PBXBuildFile; fileRef = C5F9D7D9AE6842148265DC4B /* /Users/administrator/Desktop/Navigation/widget.h */; };
+		E91FF74C55424B24891B90B8 /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist */ = {isa = PBXBuildFile; fileRef = 59B15BDC661049A9A0B5D470 /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist */; };
+		EAA94A76FC064D3484B4B866 /* /Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework */ = {isa = PBXBuildFile; fileRef = 4F592157E24C44E69A33E856 /* /Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework */; };
+		EE056A18ECDA423AA47FA7B0 /* /Users/administrator/Desktop/Navigation/collectdata.h */ = {isa = PBXBuildFile; fileRef = 9F63BAFDCD5C46DCA0A8320A /* /Users/administrator/Desktop/Navigation/collectdata.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		0FC3CC5CD9BC47828FBE33C6 /* Release */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Release;
+		};
+		5F47BA9C945F4B59B767FC82 /* RelWithDebInfo */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = RelWithDebInfo;
+		};
+		F70F3961746F4A3180975E54 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		F87B3F24BF6D4B0899D9EC83 /* MinSizeRel */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = MinSizeRel;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		15D2002C93DF414587441016 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9815E5FD01FB4CCD99AB0EBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF6A777A422B481CB8D3BE01;
+			remoteInfo = Navigation_autogen;
+		};
+		2C672B937CF84F64969AD4A1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9815E5FD01FB4CCD99AB0EBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 983A5D8CA4A34A13B1751D33;
+			remoteInfo = ALL_BUILD;
+		};
+		56D2066520D5404395DBD11B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9815E5FD01FB4CCD99AB0EBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A94232D6982D4A84820B8A2B;
+			remoteInfo = ZERO_CHECK;
+		};
+		6F629AC1FD0246AD84B70A9A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9815E5FD01FB4CCD99AB0EBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0D786582AA404E039F99C60E;
+			remoteInfo = Navigation;
+		};
+		912F324A8D6847F4B8D8A3EF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9815E5FD01FB4CCD99AB0EBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A94232D6982D4A84820B8A2B;
+			remoteInfo = ZERO_CHECK;
+		};
+		9C6D71F0F2BC414F9481D18C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9815E5FD01FB4CCD99AB0EBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A94232D6982D4A84820B8A2B;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0FB2168085D84B38B6A58754 /* /Users/administrator/Desktop/Navigation/dijkstra.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = dijkstra.cpp; path = dijkstra.cpp; sourceTree = SOURCE_ROOT; };
+		1495BAF0F9E149AFA83236B5 /* /Users/administrator/Desktop/Navigation/Dijkstra.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = Dijkstra.h; path = Dijkstra.h; sourceTree = SOURCE_ROOT; };
+		1719F53C75A245D092855279 /* /Users/administrator/Desktop/Navigation/sqlite3.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sqlite3.h; path = sqlite3.h; sourceTree = SOURCE_ROOT; };
+		1A783520882A4DEEAC8F9A7D /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		1CCF0FEB26774AB8B69532EE /* /Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtOpenGL.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework; sourceTree = "<absolute>"; };
+		25D26A2C8E9D40909F58E2FC /* /Users/administrator/Desktop/Navigation/welcome.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = welcome.cpp; path = welcome.cpp; sourceTree = SOURCE_ROOT; };
+		26CB177D2A5A43CBBB806EF9 /* /Users/administrator/Desktop/Navigation/MGraph.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = MGraph.h; path = MGraph.h; sourceTree = SOURCE_ROOT; };
+		2C643BBACB944B22B34ECB0F /* /Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtSql.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework; sourceTree = "<absolute>"; };
+		3735B6DE87B5484785EAEC8E /* /Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtNetwork.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework; sourceTree = "<absolute>"; };
+		3B7F0A07D28C4C899F6C7340 /* Navigation */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = Navigation; sourceTree = BUILT_PRODUCTS_DIR; };
+		40D8EBA8A84F4C76A865987C /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/mocs_compilation.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = mocs_compilation.cpp; path = build/Qt_6_8_0_for_iOS/Navigation_autogen/mocs_compilation.cpp; sourceTree = SOURCE_ROOT; };
+		4AAA5957A1744EB29B5CE1E2 /* /Users/administrator/Desktop/Navigation/campus_graph.dot */ = {isa = PBXFileReference; explicitFileType = sourcecode; fileEncoding = 4; name = campus_graph.dot; path = campus_graph.dot; sourceTree = SOURCE_ROOT; };
+		4E29C7FB79CD4F2A86C2BB95 /* /Users/administrator/Desktop/Navigation/shell.c */ = {isa = PBXFileReference; explicitFileType = sourcecode; fileEncoding = 4; name = shell.c; path = shell.c; sourceTree = SOURCE_ROOT; };
+		4F592157E24C44E69A33E856 /* /Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtGui.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework; sourceTree = "<absolute>"; };
+		59B15BDC661049A9A0B5D470 /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist */ = {isa = PBXFileReference; explicitFileType = sourcecode.text.plist; fileEncoding = 4; name = Info.plist; path = build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist; sourceTree = SOURCE_ROOT; };
+		5E48994AEEC34B1197787768 /* /Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtCore.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework; sourceTree = "<absolute>"; };
+		62C01292E3294BC3B74D1BE1 /* /Users/administrator/Desktop/Navigation/sqlite3.c */ = {isa = PBXFileReference; explicitFileType = sourcecode; fileEncoding = 4; name = sqlite3.c; path = sqlite3.c; sourceTree = SOURCE_ROOT; };
+		7332FBCE58C54C59B8499153 /* /Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtSvg.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework; sourceTree = "<absolute>"; };
+		8BEB16A4F8404A59AEB4BE61 /* /Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtWidgets.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework; sourceTree = "<absolute>"; };
+		9A9365FDF3834F48BE622EE9 /* /Users/administrator/Desktop/Navigation/collectdata.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = collectdata.cpp; path = collectdata.cpp; sourceTree = SOURCE_ROOT; };
+		9F63BAFDCD5C46DCA0A8320A /* /Users/administrator/Desktop/Navigation/collectdata.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = collectdata.h; path = collectdata.h; sourceTree = SOURCE_ROOT; };
+		A16EE90AE6734B4D8C366492 /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		A50B557517B94DF089005C09 /* /Users/administrator/Desktop/Navigation/sqlite3ext.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sqlite3ext.h; path = sqlite3ext.h; sourceTree = SOURCE_ROOT; };
+		AA195A2BBBD8411CA7DCE26D /* /Users/administrator/Desktop/Navigation/welcome.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = welcome.h; path = welcome.h; sourceTree = SOURCE_ROOT; };
+		AC8FC13DB4774CD4B8CD13C8 /* /Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtPdf.framework; path = /Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework; sourceTree = "<absolute>"; };
+		C5F9D7D9AE6842148265DC4B /* /Users/administrator/Desktop/Navigation/widget.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = widget.h; path = widget.h; sourceTree = SOURCE_ROOT; };
+		D1F50510ED4842E09022FBEC /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/.qt/launch_screen_storyboards/Navigation/LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = build/Qt_6_8_0_for_iOS/.qt/launch_screen_storyboards/Navigation/LaunchScreen.storyboard; sourceTree = SOURCE_ROOT; };
+		D744F151479A4D259E6A8311 /* /Users/administrator/Desktop/Navigation/alg.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = alg.cpp; path = alg.cpp; sourceTree = SOURCE_ROOT; };
+		DB9351035BBE484F931594A2 /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		E0F05BF97A024692BB0004F9 /* /Users/administrator/Desktop/Navigation/main.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = main.cpp; path = main.cpp; sourceTree = SOURCE_ROOT; };
+		FD97CFC95ED54AC0B35E0D03 /* /Users/administrator/Desktop/Navigation/widget.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = widget.cpp; path = widget.cpp; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D6F7495A89BB4248B7FFF7C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		231957F8001A455480D687C3 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		2FC486A829CF4C10939296D8 /* Navigation_autogen */ = {
+			isa = PBXGroup;
+			children = (
+				231957F8001A455480D687C3 /* CMake Rules */,
+				1A783520882A4DEEAC8F9A7D /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */,
+			);
+			name = Navigation_autogen;
+			sourceTree = "<group>";
+		};
+		43395231461A45B2BD1926E7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5E48994AEEC34B1197787768 /* /Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework */,
+				8BEB16A4F8404A59AEB4BE61 /* /Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework */,
+				2C643BBACB944B22B34ECB0F /* /Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework */,
+				1CCF0FEB26774AB8B69532EE /* /Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework */,
+				AC8FC13DB4774CD4B8CD13C8 /* /Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework */,
+				3735B6DE87B5484785EAEC8E /* /Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework */,
+				7332FBCE58C54C59B8499153 /* /Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework */,
+				4F592157E24C44E69A33E856 /* /Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		441057448E43406F98E603BC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D1F50510ED4842E09022FBEC /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/.qt/launch_screen_storyboards/Navigation/LaunchScreen.storyboard */,
+				59B15BDC661049A9A0B5D470 /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		5FC8A6BD36F845B694CBA894 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				B462072A127E4777847C6A0D /* CMake Rules */,
+				DB9351035BBE484F931594A2 /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		69BB8DA60F0E44ABB365EFC4 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				827C92DB18784CF0A76314C9 /* Source Files */,
+				6D617C656F3D4F2CBC7C491E /* Header Files */,
+				441057448E43406F98E603BC /* Resources */,
+				A16EE90AE6734B4D8C366492 /* /Users/administrator/Desktop/Navigation/CMakeLists.txt */,
+				4AAA5957A1744EB29B5CE1E2 /* /Users/administrator/Desktop/Navigation/campus_graph.dot */,
+			);
+			name = Navigation;
+			sourceTree = "<group>";
+		};
+		6D617C656F3D4F2CBC7C491E /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				1495BAF0F9E149AFA83236B5 /* /Users/administrator/Desktop/Navigation/Dijkstra.h */,
+				26CB177D2A5A43CBBB806EF9 /* /Users/administrator/Desktop/Navigation/MGraph.h */,
+				9F63BAFDCD5C46DCA0A8320A /* /Users/administrator/Desktop/Navigation/collectdata.h */,
+				1719F53C75A245D092855279 /* /Users/administrator/Desktop/Navigation/sqlite3.h */,
+				A50B557517B94DF089005C09 /* /Users/administrator/Desktop/Navigation/sqlite3ext.h */,
+				AA195A2BBBD8411CA7DCE26D /* /Users/administrator/Desktop/Navigation/welcome.h */,
+				C5F9D7D9AE6842148265DC4B /* /Users/administrator/Desktop/Navigation/widget.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		7D9EE9CEAB364A0B8A893738 = {
+			isa = PBXGroup;
+			children = (
+				69BB8DA60F0E44ABB365EFC4 /* Navigation */,
+				2FC486A829CF4C10939296D8 /* Navigation_autogen */,
+				5FC8A6BD36F845B694CBA894 /* ALL_BUILD */,
+				D75E8C1957264E16B1E58398 /* Products */,
+				43395231461A45B2BD1926E7 /* Frameworks */,
+				99DEC339FD2F485CA736FF74 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		827C92DB18784CF0A76314C9 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				D744F151479A4D259E6A8311 /* /Users/administrator/Desktop/Navigation/alg.cpp */,
+				40D8EBA8A84F4C76A865987C /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/mocs_compilation.cpp */,
+				9A9365FDF3834F48BE622EE9 /* /Users/administrator/Desktop/Navigation/collectdata.cpp */,
+				0FB2168085D84B38B6A58754 /* /Users/administrator/Desktop/Navigation/dijkstra.cpp */,
+				E0F05BF97A024692BB0004F9 /* /Users/administrator/Desktop/Navigation/main.cpp */,
+				4E29C7FB79CD4F2A86C2BB95 /* /Users/administrator/Desktop/Navigation/shell.c */,
+				62C01292E3294BC3B74D1BE1 /* /Users/administrator/Desktop/Navigation/sqlite3.c */,
+				25D26A2C8E9D40909F58E2FC /* /Users/administrator/Desktop/Navigation/welcome.cpp */,
+				FD97CFC95ED54AC0B35E0D03 /* /Users/administrator/Desktop/Navigation/widget.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		99DEC339FD2F485CA736FF74 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		B462072A127E4777847C6A0D /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		D75E8C1957264E16B1E58398 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3B7F0A07D28C4C899F6C7340 /* Navigation */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0D786582AA404E039F99C60E /* Navigation */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C1E926FC1B845F290E28746 /* Build configuration list for PBXNativeTarget "Navigation" */;
+			buildPhases = (
+				82961AA544C249C5B7EB2188 /* Resources */,
+				4630977C599D46F4B9E4AF1D /* Sources */,
+				D6F7495A89BB4248B7FFF7C3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA152DDF28EF4FDAAB0CD3E1 /* PBXTargetDependency */,
+				F3AB9DF6557F4ED0825D1DD4 /* PBXTargetDependency */,
+			);
+			name = Navigation;
+			productName = Navigation;
+			productReference = 3B7F0A07D28C4C899F6C7340 /* Navigation */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9815E5FD01FB4CCD99AB0EBA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 3D6B80CEA53D414FAE5082C1 /* Build configuration list for PBXProject "Navigation" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				F70F3961746F4A3180975E54 /* Debug */,
+				0FC3CC5CD9BC47828FBE33C6 /* Release */,
+				F87B3F24BF6D4B0899D9EC83 /* MinSizeRel */,
+				5F47BA9C945F4B59B767FC82 /* RelWithDebInfo */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 7D9EE9CEAB364A0B8A893738;
+			projectDirPath = /Users/administrator/Desktop/Navigation;
+			projectRoot = "";
+			targets = (
+				983A5D8CA4A34A13B1751D33 /* ALL_BUILD */,
+				0D786582AA404E039F99C60E /* Navigation */,
+				AF6A777A422B481CB8D3BE01 /* Navigation_autogen */,
+				A94232D6982D4A84820B8A2B /* ZERO_CHECK */,
+				7779BD52643344CE92E6075E /* install */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		06BC3BBC6D6C97CC63C06987 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/ALL_BUILD			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		705851DCCE217304739FCBFF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		87AF4882E018677E2624B544 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		93426DA6A4AC2C2AC9CE883C /* CMake PostBuild Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake PostBuild Rules";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -DBUILD_TYPE=$CONFIGURATION -DEFFECTIVE_PLATFORM_NAME=$EFFECTIVE_PLATFORM_NAME -P cmake_install.cmake
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -DBUILD_TYPE=$CONFIGURATION -DEFFECTIVE_PLATFORM_NAME=$EFFECTIVE_PLATFORM_NAME -P cmake_install.cmake
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -DBUILD_TYPE=$CONFIGURATION -DEFFECTIVE_PLATFORM_NAME=$EFFECTIVE_PLATFORM_NAME -P cmake_install.cmake
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -DBUILD_TYPE=$CONFIGURATION -DEFFECTIVE_PLATFORM_NAME=$EFFECTIVE_PLATFORM_NAME -P cmake_install.cmake
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		C25DEFD6A46B3FD9531BA6C0 /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/ZERO_CHECK			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  make -f /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  make -f /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  make -f /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  make -f /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		FA004A01538721C1C553FA7E /* Generate CMakeFiles/Navigation_autogen */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/Navigation_autogen";
+			outputPaths = (
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen,/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/mocs_compilation.cpp			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Debug
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Release
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json MinSizeRel
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json RelWithDebInfo
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Debug
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Release
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json MinSizeRel
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json RelWithDebInfo
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Debug
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Release
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json MinSizeRel
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json RelWithDebInfo
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Debug
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json Release
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json MinSizeRel
+  /Users/administrator/Qt/Tools/CMake/CMake.app/Contents/bin/cmake -E cmake_autogen /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir/AutogenInfo.json RelWithDebInfo
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		82961AA544C249C5B7EB2188 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A735D0ECBBD14A3699ACA2BB /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/.qt/launch_screen_storyboards/Navigation/LaunchScreen.storyboard */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4630977C599D46F4B9E4AF1D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F28A44B7C544884814B2437 /* /Users/administrator/Desktop/Navigation/alg.cpp */,
+				9E1FC5DD03084FC281F8EF87 /* /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/mocs_compilation.cpp */,
+				A158797F8E1D496E98B15D28 /* /Users/administrator/Desktop/Navigation/collectdata.cpp */,
+				85AFEA9BA7874C2EBDC11CBE /* /Users/administrator/Desktop/Navigation/dijkstra.cpp */,
+				2090FCB979B34B079513A408 /* /Users/administrator/Desktop/Navigation/main.cpp */,
+				A589D777A3EE4127A13CBAFC /* /Users/administrator/Desktop/Navigation/welcome.cpp */,
+				CF5E445F95154E94AAADCB39 /* /Users/administrator/Desktop/Navigation/widget.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4CB49D91B14F49B1B6263B65 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A94232D6982D4A84820B8A2B /* ZERO_CHECK */;
+			targetProxy = 912F324A8D6847F4B8D8A3EF /* PBXContainerItemProxy */;
+		};
+		68C058141C354194A14ADF3A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A94232D6982D4A84820B8A2B /* ZERO_CHECK */;
+			targetProxy = 9C6D71F0F2BC414F9481D18C /* PBXContainerItemProxy */;
+		};
+		7A7475CF5BDE4ADEAED3A201 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 983A5D8CA4A34A13B1751D33 /* ALL_BUILD */;
+			targetProxy = 2C672B937CF84F64969AD4A1 /* PBXContainerItemProxy */;
+		};
+		81CB4D0791AC43E6B90D5815 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0D786582AA404E039F99C60E /* Navigation */;
+			targetProxy = 6F629AC1FD0246AD84B70A9A /* PBXContainerItemProxy */;
+		};
+		AA152DDF28EF4FDAAB0CD3E1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A94232D6982D4A84820B8A2B /* ZERO_CHECK */;
+			targetProxy = 56D2066520D5404395DBD11B /* PBXContainerItemProxy */;
+		};
+		F3AB9DF6557F4ED0825D1DD4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF6A777A422B481CB8D3BE01 /* Navigation_autogen */;
+			targetProxy = 15D2002C93DF414587441016 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		020477C202F1407287732EAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Debug${EFFECTIVE_PLATFORM_NAME}";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_CORE_LIB,QT_WIDGETS_LIB,QT_GUI_LIB,QT_SQL_LIB,"$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/include_Debug,"$(inherited)");
+				INFOPLIST_FILE = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist;
+				INSTALL_PATH = "$(inherited)";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "-DQT_QML_DEBUG    '-std=gnu++17' ";
+				OTHER_LDFLAGS = ("-Xlinker -no_warn_duplicate_libraries '-Wl,-e,_qt_main_wrapper' -Wl,-headerpad_max_install_names","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QGifPlugin_init/QGifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QICNSPlugin_init/QICNSPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QICOPlugin_init/QICOPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/platforms/objects-Debug/QIOSIntegrationPlugin_init/QIOSIntegrationPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QJpegPlugin_init/QJpegPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QMacHeifPlugin_init/QMacHeifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QMacJp2Plugin_init/QMacJp2Plugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QPdfPlugin_init/QPdfPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/objects-Debug/QSvgIconPlugin_init/QSvgIconPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QSvgPlugin_init/QSvgPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QTgaPlugin_init/QTgaPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QTiffPlugin_init/QTiffPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QWbmpPlugin_init/QWbmpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Debug/QWebpPlugin_init/QWebpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/objects-Debug/QSQLiteDriverPlugin_init/QSQLiteDriverPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Debug/Widgets_resources_1/.qt/rcc/qrc_qstyle_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Debug/Widgets_resources_2/.qt/rcc/qrc_qstyle1_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Debug/Widgets_resources_3/.qt/rcc/qrc_qstyle_fusion_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Debug/Widgets_resources_4/.qt/rcc/qrc_qmessagebox_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Debug/Gui_resources_1/.qt/rcc/qrc_qpdf_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Debug/Gui_resources_2/.qt/rcc/qrc_gui_shaders_init.cpp.o",/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore_debug,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/QtWidgets_debug,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore_debug,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql_debug,/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/usr/lib/libsqlite3.tbd,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqgif_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqicns_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqico_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/platforms/libqios_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqjpeg_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacheif_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacjp2_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqpdf_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/libqsvgicon_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqsvg_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtga_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtiff_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwbmp_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwebp_debug.a,/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/libqsqlite_debug.a,"-framework AudioToolbox",/Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework/QtOpenGL_debug,"-framework Photos",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibjpeg_debug.a,/Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework/QtPdf_debug,/Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework/QtNetwork_debug,"-framework Security","-framework CFNetwork","-framework SystemConfiguration",/Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework/QtSvg_debug,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/QtGui_debug,"-framework CoreGraphics","-framework ImageIO","-framework OpenGLES","-framework CoreText","-framework Metal","-framework QuartzCore",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledHarfbuzz_debug.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledFreetype_debug.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibpng_debug.a,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql_debug,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore_debug,"-lz","-framework IOKit","-framework CoreFoundation","-framework Foundation","-framework UniformTypeIdentifiers","-lm",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledPcre2_debug.a,"-framework MobileCoreServices","-framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = Navigation;
+				SECTORDER_FLAGS = "";
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib,"$(inherited)");
+				SYSTEM_HEADER_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/Headers,"/Users/administrator/Qt/6.8.0/ios/mkspecs/macx-ios-clang",/Users/administrator/Qt/6.8.0/ios/include,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/Headers,"$(inherited)");
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build/Navigation.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		0A4F179E6BEC4490A4267D58 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = Navigation_autogen;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		136AD6C1BEC44298BD313E5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SYMROOT = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build;
+			};
+			name = Debug;
+		};
+		156512A7342E40BCBF7D406B /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		1DB354508A7E43CE89E57B18 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/MinSizeRel${EFFECTIVE_PLATFORM_NAME}";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_CORE_LIB,QT_NO_DEBUG,QT_WIDGETS_LIB,QT_GUI_LIB,QT_SQL_LIB,"$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/include_MinSizeRel,"$(inherited)");
+				INFOPLIST_FILE = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist;
+				INSTALL_PATH = "$(inherited)";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "-DQT_QML_DEBUG     -DNDEBUG '-std=gnu++17' ";
+				OTHER_LDFLAGS = ("-Xlinker -no_warn_duplicate_libraries '-Wl,-e,_qt_main_wrapper' -Wl,-headerpad_max_install_names","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QGifPlugin_init/QGifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QICNSPlugin_init/QICNSPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QICOPlugin_init/QICOPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/platforms/objects-Release/QIOSIntegrationPlugin_init/QIOSIntegrationPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QJpegPlugin_init/QJpegPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QMacHeifPlugin_init/QMacHeifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QMacJp2Plugin_init/QMacJp2Plugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QPdfPlugin_init/QPdfPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/objects-Release/QSvgIconPlugin_init/QSvgIconPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QSvgPlugin_init/QSvgPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QTgaPlugin_init/QTgaPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QTiffPlugin_init/QTiffPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QWbmpPlugin_init/QWbmpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QWebpPlugin_init/QWebpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/objects-Release/QSQLiteDriverPlugin_init/QSQLiteDriverPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_1/.qt/rcc/qrc_qstyle_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_2/.qt/rcc/qrc_qstyle1_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_3/.qt/rcc/qrc_qstyle_fusion_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_4/.qt/rcc/qrc_qmessagebox_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Gui_resources_1/.qt/rcc/qrc_qpdf_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Gui_resources_2/.qt/rcc/qrc_gui_shaders_init.cpp.o",/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/QtWidgets,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql,/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/usr/lib/libsqlite3.tbd,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqgif.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqicns.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqico.a,/Users/administrator/Qt/6.8.0/ios/plugins/platforms/libqios.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqjpeg.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacheif.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacjp2.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqpdf.a,/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/libqsvgicon.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqsvg.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtga.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtiff.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwbmp.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwebp.a,/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/libqsqlite.a,"-framework AudioToolbox",/Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework/QtOpenGL,"-framework Photos",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibjpeg.a,/Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework/QtPdf,/Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework/QtNetwork,"-framework Security","-framework CFNetwork","-framework SystemConfiguration",/Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework/QtSvg,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/QtGui,"-framework CoreGraphics","-framework ImageIO","-framework OpenGLES","-framework CoreText","-framework Metal","-framework QuartzCore",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledHarfbuzz.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledFreetype.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibpng.a,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,"-lz","-framework IOKit","-framework CoreFoundation","-framework Foundation","-framework UniformTypeIdentifiers","-lm",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledPcre2.a,"-framework MobileCoreServices","-framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = Navigation;
+				SECTORDER_FLAGS = "";
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib,"$(inherited)");
+				SYSTEM_HEADER_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/Headers,"/Users/administrator/Qt/6.8.0/ios/mkspecs/macx-ios-clang",/Users/administrator/Qt/6.8.0/ios/include,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/Headers,"$(inherited)");
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build/Navigation.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		281861EE47154E8891B15FA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		36337AC3CB49471F8E02845B /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		36E283DF961548B8BE426C0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		417FA2AE9154489C8F3F4E43 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build;
+			};
+			name = RelWithDebInfo;
+		};
+		48258206F2AC4396811FA6DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Release${EFFECTIVE_PLATFORM_NAME}";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_CORE_LIB,QT_NO_DEBUG,QT_WIDGETS_LIB,QT_GUI_LIB,QT_SQL_LIB,"$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/include_Release,"$(inherited)");
+				INFOPLIST_FILE = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist;
+				INSTALL_PATH = "$(inherited)";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "-DQT_QML_DEBUG     -DNDEBUG '-std=gnu++17' ";
+				OTHER_LDFLAGS = ("-Xlinker -no_warn_duplicate_libraries '-Wl,-e,_qt_main_wrapper' -Wl,-headerpad_max_install_names","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QGifPlugin_init/QGifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QICNSPlugin_init/QICNSPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QICOPlugin_init/QICOPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/platforms/objects-Release/QIOSIntegrationPlugin_init/QIOSIntegrationPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QJpegPlugin_init/QJpegPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QMacHeifPlugin_init/QMacHeifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QMacJp2Plugin_init/QMacJp2Plugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QPdfPlugin_init/QPdfPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/objects-Release/QSvgIconPlugin_init/QSvgIconPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QSvgPlugin_init/QSvgPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QTgaPlugin_init/QTgaPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QTiffPlugin_init/QTiffPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QWbmpPlugin_init/QWbmpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QWebpPlugin_init/QWebpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/objects-Release/QSQLiteDriverPlugin_init/QSQLiteDriverPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_1/.qt/rcc/qrc_qstyle_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_2/.qt/rcc/qrc_qstyle1_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_3/.qt/rcc/qrc_qstyle_fusion_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_4/.qt/rcc/qrc_qmessagebox_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Gui_resources_1/.qt/rcc/qrc_qpdf_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Gui_resources_2/.qt/rcc/qrc_gui_shaders_init.cpp.o",/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/QtWidgets,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql,/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/usr/lib/libsqlite3.tbd,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqgif.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqicns.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqico.a,/Users/administrator/Qt/6.8.0/ios/plugins/platforms/libqios.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqjpeg.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacheif.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacjp2.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqpdf.a,/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/libqsvgicon.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqsvg.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtga.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtiff.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwbmp.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwebp.a,/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/libqsqlite.a,"-framework AudioToolbox",/Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework/QtOpenGL,"-framework Photos",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibjpeg.a,/Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework/QtPdf,/Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework/QtNetwork,"-framework Security","-framework CFNetwork","-framework SystemConfiguration",/Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework/QtSvg,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/QtGui,"-framework CoreGraphics","-framework ImageIO","-framework OpenGLES","-framework CoreText","-framework Metal","-framework QuartzCore",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledHarfbuzz.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledFreetype.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibpng.a,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,"-lz","-framework IOKit","-framework CoreFoundation","-framework Foundation","-framework UniformTypeIdentifiers","-lm",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledPcre2.a,"-framework MobileCoreServices","-framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = Navigation;
+				SECTORDER_FLAGS = "";
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib,"$(inherited)");
+				SYSTEM_HEADER_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/Headers,"/Users/administrator/Qt/6.8.0/ios/mkspecs/macx-ios-clang",/Users/administrator/Qt/6.8.0/ios/include,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/Headers,"$(inherited)");
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build/Navigation.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		4EFB9CA813B849AE985F1D47 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		738F198473294F7E90A9E9CA /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		772C4DF4B0A04C6C81F55D74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build;
+			};
+			name = Release;
+		};
+		8592ACAC441B4337929D8FDB /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/RelWithDebInfo${EFFECTIVE_PLATFORM_NAME}";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_CORE_LIB,QT_NO_DEBUG,QT_WIDGETS_LIB,QT_GUI_LIB,QT_SQL_LIB,"$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/Navigation_autogen/include_RelWithDebInfo,"$(inherited)");
+				INFOPLIST_FILE = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir/Info.plist;
+				INSTALL_PATH = "$(inherited)";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "-DQT_QML_DEBUG        -DNDEBUG '-std=gnu++17' ";
+				OTHER_LDFLAGS = ("-Xlinker -no_warn_duplicate_libraries '-Wl,-e,_qt_main_wrapper' -Wl,-headerpad_max_install_names","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QGifPlugin_init/QGifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QICNSPlugin_init/QICNSPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QICOPlugin_init/QICOPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/platforms/objects-Release/QIOSIntegrationPlugin_init/QIOSIntegrationPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QJpegPlugin_init/QJpegPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QMacHeifPlugin_init/QMacHeifPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QMacJp2Plugin_init/QMacJp2Plugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QPdfPlugin_init/QPdfPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/objects-Release/QSvgIconPlugin_init/QSvgIconPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QSvgPlugin_init/QSvgPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QTgaPlugin_init/QTgaPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QTiffPlugin_init/QTiffPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QWbmpPlugin_init/QWbmpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/objects-Release/QWebpPlugin_init/QWebpPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/objects-Release/QSQLiteDriverPlugin_init/QSQLiteDriverPlugin_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_1/.qt/rcc/qrc_qstyle_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_2/.qt/rcc/qrc_qstyle1_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_3/.qt/rcc/qrc_qstyle_fusion_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Widgets_resources_4/.qt/rcc/qrc_qmessagebox_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Gui_resources_1/.qt/rcc/qrc_qpdf_init.cpp.o","/Users/administrator/Qt/6.8.0/ios/lib/objects-Release/Gui_resources_2/.qt/rcc/qrc_gui_shaders_init.cpp.o",/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/QtWidgets,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql,/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/usr/lib/libsqlite3.tbd,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqgif.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqicns.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqico.a,/Users/administrator/Qt/6.8.0/ios/plugins/platforms/libqios.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqjpeg.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacheif.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqmacjp2.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqpdf.a,/Users/administrator/Qt/6.8.0/ios/plugins/iconengines/libqsvgicon.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqsvg.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtga.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqtiff.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwbmp.a,/Users/administrator/Qt/6.8.0/ios/plugins/imageformats/libqwebp.a,/Users/administrator/Qt/6.8.0/ios/plugins/sqldrivers/libqsqlite.a,"-framework AudioToolbox",/Users/administrator/Qt/6.8.0/ios/lib/QtOpenGL.framework/QtOpenGL,"-framework Photos",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibjpeg.a,/Users/administrator/Qt/6.8.0/ios/lib/QtPdf.framework/QtPdf,/Users/administrator/Qt/6.8.0/ios/lib/QtNetwork.framework/QtNetwork,"-framework Security","-framework CFNetwork","-framework SystemConfiguration",/Users/administrator/Qt/6.8.0/ios/lib/QtSvg.framework/QtSvg,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/QtGui,"-framework CoreGraphics","-framework ImageIO","-framework OpenGLES","-framework CoreText","-framework Metal","-framework QuartzCore",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledHarfbuzz.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledFreetype.a,/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledLibpng.a,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/QtSql,/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/QtCore,"-lz","-framework IOKit","-framework CoreFoundation","-framework Foundation","-framework UniformTypeIdentifiers","-lm",/Users/administrator/Qt/6.8.0/ios/lib/libQt6BundledPcre2.a,"-framework MobileCoreServices","-framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = Navigation;
+				SECTORDER_FLAGS = "";
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib,"$(inherited)");
+				SYSTEM_HEADER_SEARCH_PATHS = (/Users/administrator/Qt/6.8.0/ios/lib/QtCore.framework/Headers,"/Users/administrator/Qt/6.8.0/ios/mkspecs/macx-ios-clang",/Users/administrator/Qt/6.8.0/ios/include,/Users/administrator/Qt/6.8.0/ios/lib/QtWidgets.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtGui.framework/Headers,/Users/administrator/Qt/6.8.0/ios/lib/QtSql.framework/Headers,"$(inherited)");
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build/Navigation.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		951B920D799C4BF0AC6F8CEC /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		960D940642D34649994C6DB9 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = Navigation_autogen;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		A9EF0F0FE928497082E85539 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		B1F115FCDAD6419993D3B1F7 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		BEBE94F16AE945FE92853DCC /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = Navigation_autogen;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		C3774ECC141F42A89A31752C /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		C85C52420E994BD8ACEDAC23 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/build;
+			};
+			name = MinSizeRel;
+		};
+		D7053AF98A204A77BF32E3D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		DD91FF58CF5F4BCDB0A4A3EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = Navigation_autogen;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		DEB550817C8B4EEC9FB177BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D6B80CEA53D414FAE5082C1 /* Build configuration list for PBXProject "Navigation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				136AD6C1BEC44298BD313E5D /* Debug */,
+				772C4DF4B0A04C6C81F55D74 /* Release */,
+				C85C52420E994BD8ACEDAC23 /* MinSizeRel */,
+				417FA2AE9154489C8F3F4E43 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6581179EC6B84727AE6D8FA4 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7053AF98A204A77BF32E3D6 /* Debug */,
+				DEB550817C8B4EEC9FB177BF /* Release */,
+				738F198473294F7E90A9E9CA /* MinSizeRel */,
+				951B920D799C4BF0AC6F8CEC /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C1E926FC1B845F290E28746 /* Build configuration list for PBXNativeTarget "Navigation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				020477C202F1407287732EAF /* Debug */,
+				48258206F2AC4396811FA6DF /* Release */,
+				1DB354508A7E43CE89E57B18 /* MinSizeRel */,
+				8592ACAC441B4337929D8FDB /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		95966BF0C6D64FA791561A13 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EFB9CA813B849AE985F1D47 /* Debug */,
+				36E283DF961548B8BE426C0C /* Release */,
+				36337AC3CB49471F8E02845B /* MinSizeRel */,
+				C3774ECC141F42A89A31752C /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9D86DF391CC84C3483E4C956 /* Build configuration list for PBXAggregateTarget "install" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				281861EE47154E8891B15FA3 /* Debug */,
+				A9EF0F0FE928497082E85539 /* Release */,
+				B1F115FCDAD6419993D3B1F7 /* MinSizeRel */,
+				156512A7342E40BCBF7D406B /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EECE5FEA57204FABBF59F3FB /* Build configuration list for PBXAggregateTarget "Navigation_autogen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD91FF58CF5F4BCDB0A4A3EB /* Debug */,
+				0A4F179E6BEC4490A4267D58 /* Release */,
+				BEBE94F16AE945FE92853DCC /* MinSizeRel */,
+				960D940642D34649994C6DB9 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9815E5FD01FB4CCD99AB0EBA /* Project object */;
+}

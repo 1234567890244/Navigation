@@ -1,0 +1,5 @@
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation.dir
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/install.dir
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/Navigation_autogen.dir
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/ALL_BUILD.dir
+/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/CMakeFiles/ZERO_CHECK.dir

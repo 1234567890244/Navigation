@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_Navigation_FILE /Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_iOS/MinSizeRel${EFFECTIVE_PLATFORM_NAME}/Navigation.app/Navigation)
+set(__QT_DEPLOY_TARGET_Navigation_TYPE EXECUTABLE)

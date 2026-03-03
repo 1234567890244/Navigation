@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-9ecf9c2aa1e5f62deefa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Navigation",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Navigation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Navigation-Debug-1eb3d2dd541b4eb4dfbc.json",
+					"name" : "Navigation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Navigation_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Navigation_autogen-Debug-fe74174acbb24eff20a9.json",
+					"name" : "Navigation_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Navigation_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Navigation_autogen_timestamp_deps-Debug-e9bc877113d3ecd0813f.json",
+					"name" : "Navigation_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/administrator/Desktop/Navigation/build/Qt_6_8_0_for_macOS-Debug",
+		"source" : "/Users/administrator/Desktop/Navigation"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
